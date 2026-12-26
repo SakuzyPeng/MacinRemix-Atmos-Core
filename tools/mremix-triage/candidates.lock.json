@@ -1,0 +1,1820 @@
+{
+  "schema_version": 1,
+  "base_lock_sha256": "7bc90709738b26a85bd25f8984d528fe8a496acc4f1c7c8018a6a248e025a4b5",
+  "models": {
+    "becruily_inst": {
+      "engine": "pymss",
+      "id": "mel_band_roformer_instrumental_becruily",
+      "model_type": "mel_band_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "Instrumental",
+        "Vocals"
+      ],
+      "predicted": [
+        "Instrumental"
+      ],
+      "files": [
+        {
+          "path": "pymss/instrumental/mel_band_roformer_instrumental_becruily.yaml",
+          "bytes": 1742,
+          "sha256": "a71083f7767ae742130418cc0966cf658bd7af1d4cc76f1bd65dbe12272e2db3"
+        },
+        {
+          "path": "pymss/instrumental/mel_band_roformer_instrumental_becruily.ckpt",
+          "bytes": 913106900,
+          "sha256": "a8da6632a1c25efb1c9be783ce9ea367d226d4b918cd6c3717c8b1d7a396041d"
+        }
+      ],
+      "verified": true
+    },
+    "becruily_voc": {
+      "engine": "pymss",
+      "id": "mel_band_roformer_vocals_becruily",
+      "model_type": "mel_band_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocals",
+        "other"
+      ],
+      "predicted": [
+        "vocals"
+      ],
+      "files": [
+        {
+          "path": "pymss/vocal/vocal_extraction/mel_band_roformer_vocals_becruily.yaml",
+          "bytes": 1729,
+          "sha256": "a3799cefc73358ca3b6f4838f10f26cdc78c1f39eadc28092df7bdb4a3d1ef33"
+        },
+        {
+          "path": "pymss/vocal/vocal_extraction/mel_band_roformer_vocals_becruily.ckpt",
+          "bytes": 913107578,
+          "sha256": "a05961310cc55fbb901290c2e8be02682942f73522b6ac76bf2ec11e347ed95a"
+        }
+      ],
+      "verified": true
+    },
+    "dry_bs": {
+      "engine": "pymss",
+      "id": "dereverb_bs_roformer_anvuew_sdr_22.5050",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "noreverb",
+        "reverb"
+      ],
+      "predicted": [
+        "noreverb"
+      ],
+      "files": [
+        {
+          "path": "pymss/reverb_echo_control/dereverb/dereverb_bs_roformer_anvuew_sdr_22.5050.yaml",
+          "bytes": 1626,
+          "sha256": "3e2e8ec6b33384b089e5a6d9c80e858d7f10cfa8febbfe28d808d963df56365d"
+        },
+        {
+          "path": "pymss/reverb_echo_control/dereverb/dereverb_bs_roformer_anvuew_sdr_22.5050.ckpt",
+          "bytes": 204496717,
+          "sha256": "b4dfa4c4aa251c0afc303e5d512d904a1c2255e51d8d0dbfbddb18d740563d42"
+        }
+      ],
+      "verified": true
+    },
+    "duet_gender": {
+      "engine": "pymss",
+      "id": "bs_roformer_male_female_by_aufr33_sdr_7.2889",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "male",
+        "female"
+      ],
+      "predicted": [
+        "male",
+        "female"
+      ],
+      "files": [
+        {
+          "path": "pymss/vocal/vocal_gender_chorus/bs_roformer_male_female_by_aufr33_sdr_7.2889.yaml",
+          "bytes": 1853,
+          "sha256": "a4bb49a80e0fef59d884ffb4b9fd9ddbe799fa3d83e5a403bf80ad5554824625"
+        },
+        {
+          "path": "pymss/vocal/vocal_gender_chorus/bs_roformer_male_female_by_aufr33_sdr_7.2889.ckpt",
+          "bytes": 527119779,
+          "sha256": "3cf11736d1b42a11ae55d8299316585921477dd2a671b24b663660846ca9861b"
+        }
+      ],
+      "verified": true
+    },
+    "duet_singers": {
+      "engine": "pymss",
+      "id": "model_mel_band_roformer_ep_0_sdr_7.9319_fixed",
+      "model_type": "mel_band_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "singer_1",
+        "singer_2"
+      ],
+      "predicted": [
+        "singer_1",
+        "singer_2"
+      ],
+      "files": [
+        {
+          "path": "pymss/vocal/duet_vocal/model_mel_band_roformer_ep_0_sdr_7.9319_fixed.yaml",
+          "bytes": 2512,
+          "sha256": "8b0b76fb2880b822f46f58ec072556fe35e60588e403714eceebaec6da14846d"
+        },
+        {
+          "path": "pymss/vocal/duet_vocal/model_mel_band_roformer_ep_0_sdr_7.9319_fixed.ckpt",
+          "bytes": 630204333,
+          "sha256": "9ae8ae1a7d2fab0a7c405fee27ac8332702a31d689de58c9fb6f63b30410832b"
+        }
+      ],
+      "verified": true
+    },
+    "hyperace_inst": {
+      "engine": "pymss",
+      "id": "bs_roformer_inst_hyperacev2",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocals",
+        "instrument"
+      ],
+      "predicted": [
+        "instrument"
+      ],
+      "files": [
+        {
+          "path": "pymss/instrumental/bs_roformer_inst_hyperacev2.yaml",
+          "bytes": 1632,
+          "sha256": "75979fedf4c0eaecd16b80f89746e7587851af00f91989c96c0b6b04cdb2eedd"
+        },
+        {
+          "path": "pymss/instrumental/bs_roformer_inst_hyperacev2.ckpt",
+          "bytes": 288725646,
+          "sha256": "4d61178ef966d2b4e9ad456ffbbc6fd5b2828df07a7af32931142c1a5ff1fe6f"
+        }
+      ],
+      "verified": true
+    },
+    "hyperace_voc": {
+      "engine": "pymss",
+      "id": "bs_roformer_voc_hyperacev2",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocals",
+        "instrument"
+      ],
+      "predicted": [
+        "vocals"
+      ],
+      "files": [
+        {
+          "path": "pymss/vocal/vocal_extraction/bs_roformer_voc_hyperacev2.yaml",
+          "bytes": 1974,
+          "sha256": "18c9edecb4168e92b3aaba6b3b9c22448b3a4ebc445becc4b4ae808e57d29f7f"
+        },
+        {
+          "path": "pymss/vocal/vocal_extraction/bs_roformer_voc_hyperacev2.ckpt",
+          "bytes": 288724430,
+          "sha256": "54cf516f621f2f460bf660ed137e244b8931bf7a2ce85ddceecff816dbc4d668"
+        }
+      ],
+      "verified": true
+    },
+    "karaoke_aufr": {
+      "engine": "pymss",
+      "id": "model_mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956",
+      "model_type": "mel_band_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "karaoke",
+        "other"
+      ],
+      "predicted": [
+        "karaoke"
+      ],
+      "files": [
+        {
+          "path": "pymss/karaoke/model_mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.yaml",
+          "bytes": 1318,
+          "sha256": "2d8164ee36c03884f02e0c07b8d0667fbb65509482a757a0503c796f9560320d"
+        },
+        {
+          "path": "pymss/karaoke/model_mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt",
+          "bytes": 913096801,
+          "sha256": "1de20d459332fe8869aeb01327a31df0032262706e1365114e852dc271779813"
+        }
+      ],
+      "verified": true
+    },
+    "karaoke_duality": {
+      "engine": "pymss",
+      "id": "mel_band_roformer_duality_kara2_student",
+      "model_type": "mel_band_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocals",
+        "backing",
+        "lead",
+        "instrumental"
+      ],
+      "predicted": [
+        "vocals",
+        "backing",
+        "lead",
+        "instrumental"
+      ],
+      "files": [
+        {
+          "path": "pymss/karaoke/mel_band_roformer_duality_kara2_student.yaml",
+          "bytes": 1181,
+          "sha256": "8b950ec11cd29602e9dd141d534f937ec9cced0df9e48eaad9412622c0e6fea6"
+        },
+        {
+          "path": "pymss/karaoke/mel_band_roformer_duality_kara2_student.ckpt",
+          "bytes": 464402411,
+          "sha256": "851bf0e1458dab491446b19b1442b12433b5de7d9dfed8f98de5c73de0ae5115"
+        }
+      ],
+      "verified": true
+    },
+    "karaoke_gilliaan": {
+      "engine": "pymss",
+      "id": "gilliaan_melroformer_karaoke_v1",
+      "model_type": "mel_band_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "lead",
+        "back-instrum"
+      ],
+      "predicted": [
+        "lead",
+        "back-instrum"
+      ],
+      "files": [
+        {
+          "path": "pymss/karaoke/gilliaan_melroformer_karaoke_v1.yaml",
+          "bytes": 1501,
+          "sha256": "6335e208665f5927f8ce8ffc420b733dc475b4f6b2d32b439528d20ebb6dc8d9"
+        },
+        {
+          "path": "pymss/karaoke/gilliaan_melroformer_karaoke_v1.ckpt",
+          "bytes": 869725664,
+          "sha256": "6aee6813b27f5f27d81c9be46f17c0db34fa7194e5e57276211a76477506061f"
+        }
+      ],
+      "verified": true
+    },
+    "mega_accordion": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_accordion_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "accordion",
+        "other"
+      ],
+      "predicted": [
+        "accordion"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_accordion_mvsep.yaml",
+          "bytes": 1577,
+          "sha256": "f9c6a1a39d9b7b7fd3fa4aae27c78737861ea6b797018a00660a87e55cd29f94"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_accordion_mvsep.ckpt",
+          "bytes": 77619808,
+          "sha256": "aafcbe186aaec0489d28e388d9d1d3c12660c5640a8494bdaf3cbfee60c08c78"
+        }
+      ],
+      "verified": true
+    },
+    "mega_acoustic_guitar": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_acoustic-guitar_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "acoustic-guitar",
+        "other"
+      ],
+      "predicted": [
+        "acoustic-guitar"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_acoustic-guitar_mvsep.yaml",
+          "bytes": 1589,
+          "sha256": "77e6a71f4451c207af7a498e403264ec695890be1d27351f87a1f95d7083df0d"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_acoustic-guitar_mvsep.ckpt",
+          "bytes": 77624038,
+          "sha256": "fa386b2e7b1ea4f12b9b5c557444c0dc78648ef4ee299de2759d86457e182b3e"
+        }
+      ],
+      "verified": true
+    },
+    "mega_back_vocal": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_back-vocal_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "back-vocal",
+        "other"
+      ],
+      "predicted": [
+        "back-vocal"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_back-vocal_mvsep.yaml",
+          "bytes": 1579,
+          "sha256": "41231127b1f72cca550c848e30f1108c607d2ca7e7d1958591bdea2b2db3e7bb"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_back-vocal_mvsep.ckpt",
+          "bytes": 77620513,
+          "sha256": "9e60a9057340574977b0f858084113d952ba4731a7bbe054bf49d1d5338ca9d9"
+        }
+      ],
+      "verified": true
+    },
+    "mega_banjo": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_banjo_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "banjo",
+        "other"
+      ],
+      "predicted": [
+        "banjo"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_banjo_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "51ac1c822705f1a7d3b94e9f9a003b9eddf1f4856d8d0c4ca5357076eb22edab"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_banjo_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "7f9d0ad56db9289c767d41104156c2dce5b88631e05958bc78479b77e62e4f0d"
+        }
+      ],
+      "verified": true
+    },
+    "mega_bass": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_bass_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "bass",
+        "other"
+      ],
+      "predicted": [
+        "bass"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bass_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "6dbc16d12aadb3aa02e267f628cd628fb6eacfd0b0d0a2236161c026f30fe369"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bass_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "b17600dd1c2027a72ab34180ff6191d3bdeb786db9fbb13c58337c33fc10163c"
+        }
+      ],
+      "verified": true
+    },
+    "mega_bassoon": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_bassoon_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "bassoon",
+        "other"
+      ],
+      "predicted": [
+        "bassoon"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bassoon_mvsep.yaml",
+          "bytes": 1573,
+          "sha256": "6673d289521241e2176bbf9a60242086a61357ae930113712781f0126996255c"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bassoon_mvsep.ckpt",
+          "bytes": 77618398,
+          "sha256": "2d7329356a80027377e11d6d20c1c37a6b1c8a97e6fc502379142ba88773caae"
+        }
+      ],
+      "verified": true
+    },
+    "mega_bells": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_bells_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "bells",
+        "other"
+      ],
+      "predicted": [
+        "bells"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bells_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "2a87b20c03640a09e7e4ead90ada790aa128ea8ede990b98afab152859409e53"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bells_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "6328f387259bb50ef12e36d3ef6cc5703520a0a89cd3bd743cf4f420f87701b8"
+        }
+      ],
+      "verified": true
+    },
+    "mega_bowed_strings": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_bowed_strings_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "bowed_strings",
+        "other"
+      ],
+      "predicted": [
+        "bowed_strings"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bowed_strings_mvsep.yaml",
+          "bytes": 1585,
+          "sha256": "c2cbd73c4a5b46e0a933aa44a96ced18eb065ea9e8b6321bf1b572b3cdaec62d"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_bowed_strings_mvsep.ckpt",
+          "bytes": 77622628,
+          "sha256": "598a644d78dd6a385140b2134733eef42d9525805a84d55f224c80a1ca39ff61"
+        }
+      ],
+      "verified": true
+    },
+    "mega_brass": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_brass_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "brass",
+        "other"
+      ],
+      "predicted": [
+        "brass"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_brass_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "1d2571fcde175ebd0ac40f055c3f61d9cc04466b82f0193a7109d5d56b733f39"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_brass_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "e7d7bf86a031f3253019ff9dc424485d8085946fc428ab66522c568ee17b8027"
+        }
+      ],
+      "verified": true
+    },
+    "mega_cello": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_cello_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "cello",
+        "other"
+      ],
+      "predicted": [
+        "cello"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_cello_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "10aaee25672f1d69b3a0348d81d0760923bd6dbcf894b4c070fac85c2ade331e"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_cello_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "bb6600ebc4dfe1d896d221073d114f51902a0b385afa23503034b9e8befba62c"
+        }
+      ],
+      "verified": true
+    },
+    "mega_clarinet": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_clarinet_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "clarinet",
+        "other"
+      ],
+      "predicted": [
+        "clarinet"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_clarinet_mvsep.yaml",
+          "bytes": 1575,
+          "sha256": "f95880336174c8002290efcbe93574400e7923ec396c1b840ced4f5543a44658"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_clarinet_mvsep.ckpt",
+          "bytes": 77619103,
+          "sha256": "3c4ac033c03727943a491e05dc9c9aebbd92afc3d8e83b3484881e9ed3f3dde7"
+        }
+      ],
+      "verified": true
+    },
+    "mega_congas": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_congas_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "congas",
+        "other"
+      ],
+      "predicted": [
+        "congas"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_congas_mvsep.yaml",
+          "bytes": 1571,
+          "sha256": "5d7bb3b0e501c4e297e56f861a7028d039fff1631e03d6649db0844efd5ae5bd"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_congas_mvsep.ckpt",
+          "bytes": 77617693,
+          "sha256": "78885092a3fdf0f63f349ba34e8fa4ff1ef84959a7e94f544b437e2404af5287"
+        }
+      ],
+      "verified": true
+    },
+    "mega_digital_piano": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_digital-piano_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "digital-piano",
+        "other"
+      ],
+      "predicted": [
+        "digital-piano"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_digital-piano_mvsep.yaml",
+          "bytes": 1585,
+          "sha256": "f769be4607cca070832290f83be88a0da02fc954b065fcc2c5fb89f89056917d"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_digital-piano_mvsep.ckpt",
+          "bytes": 77622628,
+          "sha256": "481c741ff36208c9b11860297ff5c9a502873662724d35a437bf64aaade890bd"
+        }
+      ],
+      "verified": true
+    },
+    "mega_dobro": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_dobro_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "dobro",
+        "other"
+      ],
+      "predicted": [
+        "dobro"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_dobro_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "9dc37ca36675179d4f2e177184f4292e52b8be192f0550a875dfe70d490b7643"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_dobro_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "a8b99b1b837f04200cbb5b99d33c0ea2ac46bb76424879385d8fc6dde8abfe0b"
+        }
+      ],
+      "verified": true
+    },
+    "mega_double_bass": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_double-bass_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "double-bass",
+        "other"
+      ],
+      "predicted": [
+        "double-bass"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_double-bass_mvsep.yaml",
+          "bytes": 1581,
+          "sha256": "b4db56c54523c041698c977558f645e5919fca68f54a86fa82846c33f6efcf6e"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_double-bass_mvsep.ckpt",
+          "bytes": 77621218,
+          "sha256": "731d7bcaae4ce02f5a19116c1b5c1004bfe7208d14cc6b93aaab2753c0302cfb"
+        }
+      ],
+      "verified": true
+    },
+    "mega_drums": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_drums_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "drums",
+        "other"
+      ],
+      "predicted": [
+        "drums"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_drums_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "54b000d84b0fd863f7cf1955fc07fa2f8327805e7bc15c776744691d5f11d723"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_drums_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "abfa64203417f0874aa3936320b1666364ef1badd917f5613a3017d0ea73c7a2"
+        }
+      ],
+      "verified": true
+    },
+    "mega_electric_guitar": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_electric-guitar_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "electric-guitar",
+        "other"
+      ],
+      "predicted": [
+        "electric-guitar"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_electric-guitar_mvsep.yaml",
+          "bytes": 1589,
+          "sha256": "cb235299e7b58b11aedb2a359f7e03c5ab93d9f03fe4ef95683fe9ff65ffadbf"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_electric-guitar_mvsep.ckpt",
+          "bytes": 77624038,
+          "sha256": "cd506bfce9474f91a31001967f2c4935ce4e67f643da3df20d04058da927c553"
+        }
+      ],
+      "verified": true
+    },
+    "mega_flute": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_flute_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "flute",
+        "other"
+      ],
+      "predicted": [
+        "flute"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_flute_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "78207aa8e43dd8a734240c0d8eaab6f534a817dae2786b74153473310f5206f6"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_flute_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "65dfa1e2c093165812cbdf8945715e7f71566bc3a8196ecad3edce1d29bb2e45"
+        }
+      ],
+      "verified": true
+    },
+    "mega_french_horn": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_french-horn_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "french-horn",
+        "other"
+      ],
+      "predicted": [
+        "french-horn"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_french-horn_mvsep.yaml",
+          "bytes": 1581,
+          "sha256": "cb453739b827baa14fd242fcb2c39007eac8760813f9a232d2f01d8becb08e41"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_french-horn_mvsep.ckpt",
+          "bytes": 77621218,
+          "sha256": "484b9e68a962891daffb1d671f847509a7e6c7f72de42c445c774881dfe2c420"
+        }
+      ],
+      "verified": true
+    },
+    "mega_glockenspiel": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_glockenspiel_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "glockenspiel",
+        "other"
+      ],
+      "predicted": [
+        "glockenspiel"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_glockenspiel_mvsep.yaml",
+          "bytes": 1583,
+          "sha256": "ad0320a9b56a00ce5eb91c1761c881a1b42a696dcea638e80386a0b5da73f3ec"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_glockenspiel_mvsep.ckpt",
+          "bytes": 77621923,
+          "sha256": "dc18ac41fb8e0e1cf2dcb290d67c9e2f7a295f380e91864eda9f3cc805015231"
+        }
+      ],
+      "verified": true
+    },
+    "mega_guitar": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_guitar_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "guitar",
+        "other"
+      ],
+      "predicted": [
+        "guitar"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_guitar_mvsep.yaml",
+          "bytes": 1571,
+          "sha256": "6662b795a3905ea5593e4e02c05e9273c2d4334538249643e7f9b980dc7467e8"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_guitar_mvsep.ckpt",
+          "bytes": 77617693,
+          "sha256": "9e4524d60cc7eb01eae4048ecda6e3fbf9a9a404e12838f4ed58b8dfb733762d"
+        }
+      ],
+      "verified": true
+    },
+    "mega_harmonica": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_harmonica_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "harmonica",
+        "other"
+      ],
+      "predicted": [
+        "harmonica"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_harmonica_mvsep.yaml",
+          "bytes": 1577,
+          "sha256": "7f1d2819bb10734502c222025987a7848fec800a758ba5aa7b695fcdd5d306de"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_harmonica_mvsep.ckpt",
+          "bytes": 77619808,
+          "sha256": "90f9e794573c6492695efb18c5bd8967f28f7a1832aa9d237a2ebe53ffd7347c"
+        }
+      ],
+      "verified": true
+    },
+    "mega_harp": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_harp_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "harp",
+        "other"
+      ],
+      "predicted": [
+        "harp"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_harp_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "f4ffcbf3f5be9b5cad404dfa2cfc866b422296bc34f9340c31944c8b372106a3"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_harp_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "5fde42f720b062391e5a62df3b0ab86244bb0a6471b4896db3677e88cbf90ef6"
+        }
+      ],
+      "verified": true
+    },
+    "mega_harpsichord": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_harpsichord_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "harpsichord",
+        "other"
+      ],
+      "predicted": [
+        "harpsichord"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_harpsichord_mvsep.yaml",
+          "bytes": 1581,
+          "sha256": "63a993c4daf859223b76ae4706d9930351f3283d13711b77b25a41970ac931bb"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_harpsichord_mvsep.ckpt",
+          "bytes": 77621218,
+          "sha256": "362f6c681a465aea21d3d4b8d8eba29e0e2ae41152bf0b8798201cfb00f32ee1"
+        }
+      ],
+      "verified": true
+    },
+    "mega_hh": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_hh_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "hh",
+        "other"
+      ],
+      "predicted": [
+        "hh"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_hh_mvsep.yaml",
+          "bytes": 1563,
+          "sha256": "255cdb1e966870cc01bf84be979da3a1e3d705b97f49f68e51c6368de6afcf10"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_hh_mvsep.ckpt",
+          "bytes": 77614809,
+          "sha256": "94901a05d358f16b2de4064eec45f0947bb28bf239040a3fe79e2ae7fadd2984"
+        }
+      ],
+      "verified": true
+    },
+    "mega_keys": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_keys_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "keys",
+        "other"
+      ],
+      "predicted": [
+        "keys"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_keys_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "a56716fe736d4e4db9a1375b236703cc4c2e3780c7fe1e8dc3e2074b3bc09756"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_keys_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "4bc2bde8c5b26d5e22720304deace45dfeaffb2d02dc07922a8f2be17d82c844"
+        }
+      ],
+      "verified": true
+    },
+    "mega_kick": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_kick_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "kick",
+        "other"
+      ],
+      "predicted": [
+        "kick"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_kick_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "d6b80d69dbbc4df964bf5991fa94c6287f07b85063782d95bc4d39a461c97ea3"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_kick_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "ad914b83f9ef13bedf9608771f4f1a86174e27a84f7f235dc2d1dd91bab85fbc"
+        }
+      ],
+      "verified": true
+    },
+    "mega_lead_vocal": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_lead-vocal_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "lead-vocal",
+        "other"
+      ],
+      "predicted": [
+        "lead-vocal"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_lead-vocal_mvsep.yaml",
+          "bytes": 1579,
+          "sha256": "c27dc11f977ae1168664955bc7818a0ef090d82fdbe0d4b13d1127e2652fb64a"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_lead-vocal_mvsep.ckpt",
+          "bytes": 77620513,
+          "sha256": "7622ef83040f3a1e683d4250af10bcc52ebc36f0b4188ff2101d23c6dae310ce"
+        }
+      ],
+      "verified": true
+    },
+    "mega_mandolin": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_mandolin_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "mandolin",
+        "other"
+      ],
+      "predicted": [
+        "mandolin"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_mandolin_mvsep.yaml",
+          "bytes": 1575,
+          "sha256": "5526a62400628d25305a4806f5c7e3e55321b31765b5f101a23e4303a4911650"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_mandolin_mvsep.ckpt",
+          "bytes": 77619103,
+          "sha256": "1a5589c6ee51a8f3f87f68e48aaf41792c31f63d5c0eaba497ae0ecd4bb6a675"
+        }
+      ],
+      "verified": true
+    },
+    "mega_marimba": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_marimba_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "marimba",
+        "other"
+      ],
+      "predicted": [
+        "marimba"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_marimba_mvsep.yaml",
+          "bytes": 1573,
+          "sha256": "2f283b316149145081cb0e6844c62e6e0c4a297cf92525ef68a79e8ebd55cbb2"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_marimba_mvsep.ckpt",
+          "bytes": 77618398,
+          "sha256": "559835d6525898228f1ebcfac770ed44185217e547159a3c0f836391637fc3e8"
+        }
+      ],
+      "verified": true
+    },
+    "mega_oboe": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_oboe_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "oboe",
+        "other"
+      ],
+      "predicted": [
+        "oboe"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_oboe_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "85edc82dca52e29eb3b4dda4f4acefa16db5424ae8c006a3c5bdeed06fa89147"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_oboe_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "7de88790f82b86af910f943f5a31f30237c48997011e6123c5922449f2a22285"
+        }
+      ],
+      "verified": true
+    },
+    "mega_organ": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_organ_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "organ",
+        "other"
+      ],
+      "predicted": [
+        "organ"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_organ_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "c9fee5cb3dc06ce90fef1d4c306b252a8c9fe8876266904841bf32e53e277f28"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_organ_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "14c1c2a26fbd5061be85a31a170b6989ba296871895905ea6a1a048d200895ba"
+        }
+      ],
+      "verified": true
+    },
+    "mega_percussion": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_percussion_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "percussion",
+        "other"
+      ],
+      "predicted": [
+        "percussion"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_percussion_mvsep.yaml",
+          "bytes": 1579,
+          "sha256": "db3f192bd8ecd0405a129f8abeea832752e52dc535ebf595bb1f0cdfc4781be5"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_percussion_mvsep.ckpt",
+          "bytes": 77620513,
+          "sha256": "82187665185d51e6050b4d6afaf45e7acafd85d1eefffd86c47ac0aa601e089f"
+        }
+      ],
+      "verified": true
+    },
+    "mega_piano": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_piano_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "piano",
+        "other"
+      ],
+      "predicted": [
+        "piano"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_piano_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "989a18c9ac6b31cc779ed4004bbc61f921ad3f5f1d18467562c0e47f2d06414b"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_piano_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "8e58ad544386136028ec1f5764bb95a235235492144112d94782ff1333905fe9"
+        }
+      ],
+      "verified": true
+    },
+    "mega_saxophone": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_saxophone_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "saxophone",
+        "other"
+      ],
+      "predicted": [
+        "saxophone"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_saxophone_mvsep.yaml",
+          "bytes": 1577,
+          "sha256": "362976ea8390e3d69883d4f40b85624f1e211e87908e52e676ad0c73d30ece11"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_saxophone_mvsep.ckpt",
+          "bytes": 77619808,
+          "sha256": "7027da3852828194f224f5f822582a38015b0afc452fe3e407229084c10de6a9"
+        }
+      ],
+      "verified": true
+    },
+    "mega_sitar": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_sitar_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "sitar",
+        "other"
+      ],
+      "predicted": [
+        "sitar"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_sitar_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "edf6dae4228b0a7e93cea0f91636aa9e675943213246b7da86eeaf42858b7fbb"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_sitar_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "32683e3fcddebe1a5605fb5cffc76f8e89ec19d35f0ed49fe6f0f31476fd37d1"
+        }
+      ],
+      "verified": true
+    },
+    "mega_snare": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_snare_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "snare",
+        "other"
+      ],
+      "predicted": [
+        "snare"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_snare_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "066457c0d5d52a58059a655f1a9380cef9be4758a154b96d342def2c500860c8"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_snare_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "c4cde14867f1311836d4aa07649e39df4df43c4ba98780783fe96cd4fe8293bf"
+        }
+      ],
+      "verified": true
+    },
+    "mega_tambourine": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_tambourine_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "tambourine",
+        "other"
+      ],
+      "predicted": [
+        "tambourine"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_tambourine_mvsep.yaml",
+          "bytes": 1579,
+          "sha256": "1a06cd034339fbe7762be890b126e28e8ac00eb50dceff900f51bca53df48984"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_tambourine_mvsep.ckpt",
+          "bytes": 77620513,
+          "sha256": "8e22d5e185ab3db1262f1fc6b98eff22d9f97fc6f6e7f381cacf4624e6b69ad2"
+        }
+      ],
+      "verified": true
+    },
+    "mega_timpani": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_timpani_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "timpani",
+        "other"
+      ],
+      "predicted": [
+        "timpani"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_timpani_mvsep.yaml",
+          "bytes": 1573,
+          "sha256": "cb55c177234cad6e0b64c421d0d7cf648ee9997b76b3bf03a4d1f52eec29b13d"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_timpani_mvsep.ckpt",
+          "bytes": 77618398,
+          "sha256": "a2f4813c366246f3af010340d9f1c7854bcb48e3187e51065dfaff34ca515b54"
+        }
+      ],
+      "verified": true
+    },
+    "mega_toms": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_toms_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "toms",
+        "other"
+      ],
+      "predicted": [
+        "toms"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_toms_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "254151801cd584657f3b2ee4fed6e6187cc7790af338d186fa8105b842f901da"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_toms_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "ceb45bbc16419363bb842484dadcc786a9ca290c4553c9eced0e98dc8f0f2458"
+        }
+      ],
+      "verified": true
+    },
+    "mega_triangle": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_triangle_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "triangle",
+        "other"
+      ],
+      "predicted": [
+        "triangle"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_triangle_mvsep.yaml",
+          "bytes": 1575,
+          "sha256": "94e2cc59e8d84e729ee6cd9d8898f5c840dfde06b94e554d35c80c6bfdbc6261"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_triangle_mvsep.ckpt",
+          "bytes": 77619103,
+          "sha256": "8e3692157868c6c7d0d4d6f36be263ed363e01cf66e4c97a400acb8c05ca250f"
+        }
+      ],
+      "verified": true
+    },
+    "mega_trombone": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_trombone_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "trombone",
+        "other"
+      ],
+      "predicted": [
+        "trombone"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_trombone_mvsep.yaml",
+          "bytes": 1575,
+          "sha256": "2de1b5ad285ae456cc0919731856f6b09eead857509152b145fcceb184cab3f2"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_trombone_mvsep.ckpt",
+          "bytes": 77619103,
+          "sha256": "f50d2e13e3e02cd74c3a5e084975d64a2a1f2090757c64495944a00823947f0d"
+        }
+      ],
+      "verified": true
+    },
+    "mega_trumpet": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_trumpet_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "trumpet",
+        "other"
+      ],
+      "predicted": [
+        "trumpet"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_trumpet_mvsep.yaml",
+          "bytes": 1573,
+          "sha256": "a21d02cb5918c99cca36462ec89f797ebeec572908cac60903758881bec6848c"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_trumpet_mvsep.ckpt",
+          "bytes": 77618398,
+          "sha256": "47530e8c6ee14eb3f4469efc629b0a3942cfff062f3a7eb788cb15355fd7b724"
+        }
+      ],
+      "verified": true
+    },
+    "mega_tuba": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_tuba_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "tuba",
+        "other"
+      ],
+      "predicted": [
+        "tuba"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_tuba_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "6e0df35e3019a71a93cfaafc855a2628e5b1842ecb893550a389b774128c290f"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_tuba_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "0bb341f247101ba9e723a57089e0bdade930eab9fa09c349d1d36c3272bce34f"
+        }
+      ],
+      "verified": true
+    },
+    "mega_ukulele": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_ukulele_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "ukulele",
+        "other"
+      ],
+      "predicted": [
+        "ukulele"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_ukulele_mvsep.yaml",
+          "bytes": 1573,
+          "sha256": "d64aedc59ee21d3b84d76eadddba03e9ea035dc6275b847421870d64b548a623"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_ukulele_mvsep.ckpt",
+          "bytes": 77618398,
+          "sha256": "56eb5a2cb4c3a45be630c27b03815ead66e9a892922b84f9ac27eeb1fe0be2f0"
+        }
+      ],
+      "verified": true
+    },
+    "mega_viola": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_viola_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "viola",
+        "other"
+      ],
+      "predicted": [
+        "viola"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_viola_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "ea688e3a488012a9868e2cf84adfc1ea48c3d07f36ae220bebed0650a4ba43ad"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_viola_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "41d47d879a45fe94bba0db01476cce5e93395b06c756b98463b1eda95a468354"
+        }
+      ],
+      "verified": true
+    },
+    "mega_violin": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_violin_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "violin",
+        "other"
+      ],
+      "predicted": [
+        "violin"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_violin_mvsep.yaml",
+          "bytes": 1571,
+          "sha256": "9e03151bbd4100486d42b1ef7be9735ee09f38ae554227189368b6e41e622517"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_violin_mvsep.ckpt",
+          "bytes": 77617693,
+          "sha256": "43dd11a1816ba7c58d74f4de1a48ffc05b98fc499dfb24cf8e71c5ba729f2ada"
+        }
+      ],
+      "verified": true
+    },
+    "mega_vocal": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_vocal_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocal",
+        "other"
+      ],
+      "predicted": [
+        "vocal"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_vocal_mvsep.yaml",
+          "bytes": 1569,
+          "sha256": "d810ad9784aecf3ec4a0d33c1a1c32bce5ed5a268be3bd05756199de14ba5140"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_vocal_mvsep.ckpt",
+          "bytes": 77616988,
+          "sha256": "917580ad6a1bab75d1b438db537ab98387839efb1809e5a50c78b7afdb96c8af"
+        }
+      ],
+      "verified": true
+    },
+    "mega_wind": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_wind_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "wind",
+        "other"
+      ],
+      "predicted": [
+        "wind"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_wind_mvsep.yaml",
+          "bytes": 1567,
+          "sha256": "f4299056438ecbcd89685263bc4052dd1cb9b9459257337a39be44da9fd3836c"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_wind_mvsep.ckpt",
+          "bytes": 77616219,
+          "sha256": "c2ae2f8b7aa777dba3596fa8a8c0aec42b1bf3c493ebdc9aaf2daeffcab9d025"
+        }
+      ],
+      "verified": true
+    },
+    "mega_wind_chimes": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_wind-chimes_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "wind-chimes",
+        "other"
+      ],
+      "predicted": [
+        "wind-chimes"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_wind-chimes_mvsep.yaml",
+          "bytes": 1581,
+          "sha256": "1dee846e7b3c848ec687aa2e6b23bf43cfd9d782542cf6495a4418bfc9414607"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_wind-chimes_mvsep.ckpt",
+          "bytes": 77621218,
+          "sha256": "9bcb89de76916a44243e89ffd02051b527848afd8d2d618bd82e04de3bd861f3"
+        }
+      ],
+      "verified": true
+    },
+    "mega_woodwind": {
+      "engine": "pymss",
+      "id": "bs_mega_53stem_woodwind_mvsep",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "woodwind",
+        "other"
+      ],
+      "predicted": [
+        "woodwind"
+      ],
+      "files": [
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_woodwind_mvsep.yaml",
+          "bytes": 1575,
+          "sha256": "4cbc36a498993cd2c6959897f690a531a311b9bd1daa5e7f8d065ad36d69b9b6"
+        },
+        {
+          "path": "pymss/music_stems/mega_53_stems/bs_mega_53stem_woodwind_mvsep.ckpt",
+          "bytes": 77619103,
+          "sha256": "9a1335d2cd21cd4fdd6964e7ab96c9e9776b2643644f763e2f59bb6c53d39060"
+        }
+      ],
+      "verified": true
+    },
+    "resurrection_inst": {
+      "engine": "pymss",
+      "id": "BS-Roformer-Resurrection-Inst",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocals",
+        "other"
+      ],
+      "predicted": [
+        "other"
+      ],
+      "files": [
+        {
+          "path": "pymss/vocal/vocal_instrumental_dual/BS-Roformer-Resurrection-Inst.yaml",
+          "bytes": 2637,
+          "sha256": "149c5c959050091fe673e733759fdbbf00a4710982e953a7079c630180501776"
+        },
+        {
+          "path": "pymss/vocal/vocal_instrumental_dual/BS-Roformer-Resurrection-Inst.ckpt",
+          "bytes": 204483033,
+          "sha256": "16311025a5133ae6411760ccfe9e3e66b31a01d9d8bec0a03fa7ec4bedac7a15"
+        }
+      ],
+      "verified": true
+    },
+    "revive3e": {
+      "engine": "pymss",
+      "id": "bs_roformer_revive3e",
+      "model_type": "bs_roformer",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "vocals",
+        "other"
+      ],
+      "predicted": [
+        "vocals"
+      ],
+      "files": [
+        {
+          "path": "pymss/experimental_general/bs_roformer_revive3e.yaml",
+          "bytes": 1767,
+          "sha256": "c95db0635555dc04e2630baa304c175daa4e5fc50cc0b31166d16323c9e5d4d0"
+        },
+        {
+          "path": "pymss/experimental_general/bs_roformer_revive3e.ckpt",
+          "bytes": 639326600,
+          "sha256": "1b0751b9a15c591407c3b77f08eb4ad3005e42e96051f3f2b39760f1130c467b"
+        }
+      ],
+      "verified": true
+    },
+    "apollo_vocals": {
+      "engine": "pymss",
+      "id": "model_apollo_vocals_ep_54",
+      "task": "restore",
+      "model_type": "apollo",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "restored"
+      ],
+      "predicted": [
+        "restored"
+      ],
+      "files": [
+        {
+          "path": "pymss/cleanup/audio_restoration/model_apollo_vocals_ep_54.yaml",
+          "bytes": 494,
+          "sha256": "caa5981df1fd476fbdfb6175207789bb1e2e68dcf628814feee4c74c9a722969"
+        },
+        {
+          "path": "pymss/cleanup/audio_restoration/model_apollo_vocals_ep_54.ckpt",
+          "bytes": 194278526,
+          "sha256": "59e1311f93e1f0fde6d5d11fa69d97e41cdee39be38f0cf4ccb80cfce34b2a2b"
+        }
+      ],
+      "verified": true,
+      "config_outputs": [
+        "restored",
+        "addition"
+      ],
+      "inference": {
+        "chunk_size": 88200,
+        "overlap_size": 44100
+      }
+    },
+    "apollo_uni": {
+      "engine": "pymss",
+      "id": "apollo_model_uni",
+      "task": "restore",
+      "model_type": "apollo",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "restored"
+      ],
+      "predicted": [
+        "restored"
+      ],
+      "files": [
+        {
+          "path": "pymss/experimental_general/apollo_model_uni.yaml",
+          "bytes": 494,
+          "sha256": "b8907db2acddef203f3e3c17fd71c2025a32732c7693988e74a7781515a699dd"
+        },
+        {
+          "path": "pymss/experimental_general/apollo_model_uni.ckpt",
+          "bytes": 146867952,
+          "sha256": "11433256eca90143d32f1108d156ac756fd0201fbc69e5f736def4062fb52186"
+        }
+      ],
+      "verified": true,
+      "config_outputs": [
+        "restored",
+        "addition"
+      ],
+      "inference": {
+        "chunk_size": 88200,
+        "overlap_size": 44100
+      }
+    },
+    "apollo_mp3": {
+      "engine": "pymss",
+      "id": "Apollo_LQ_MP3_restoration",
+      "task": "restore",
+      "model_type": "apollo",
+      "sample_rate": 44100,
+      "channels": 2,
+      "outputs": [
+        "restored"
+      ],
+      "predicted": [
+        "restored"
+      ],
+      "files": [
+        {
+          "path": "pymss/cleanup/audio_restoration/Apollo_LQ_MP3_restoration.yaml",
+          "bytes": 493,
+          "sha256": "80bf789f8aea563845c5b775c5b0783b1136f039be5f0d8642f6dd910737d3f3"
+        },
+        {
+          "path": "pymss/cleanup/audio_restoration/Apollo_LQ_MP3_restoration.pymss_state_dict.pt",
+          "bytes": 66528927,
+          "sha256": "a6f3c0eaa983e319f9285668802115d67b7a1cbae6f8b522a82d322e006d537f"
+        }
+      ],
+      "verified": true,
+      "config_outputs": [
+        "restored",
+        "addition"
+      ],
+      "inference": {
+        "chunk_size": 88200,
+        "overlap_size": 44100
+      }
+    }
+  }
+}

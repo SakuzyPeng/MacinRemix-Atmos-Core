@@ -1,0 +1,29 @@
+[package]
+name = "macinremix-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "mremix"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+mr_io.workspace = true
+mr_spec.workspace = true
+mr_analysis.workspace = true
+mr_dsp.workspace = true
+mr_engine.workspace = true
+mr_render.workspace = true
+mr_qc.workspace = true
+clap.workspace = true
+ctrlc.workspace = true
+zip.workspace = true
+
+[lints]
+workspace = true

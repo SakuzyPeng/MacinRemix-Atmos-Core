@@ -1,0 +1,137 @@
+{
+  "lock_sha256": "7bc90709738b26a85bd25f8984d528fe8a496acc4f1c7c8018a6a248e025a4b5",
+  "smoke": true,
+  "models": {
+    "vocals": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "vocals": 1.0386848771304358e-05,
+        "other": 0.394941508769989
+      }
+    },
+    "six_stem": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "bass": 4.690546484198421e-05,
+        "drums": 0.32327425479888916,
+        "other": 0.3951292932033539,
+        "vocals": 2.7993617095489753e-06,
+        "guitar": 8.537849680578802e-06,
+        "piano": 7.5866955739911646e-06
+      }
+    },
+    "instrumental": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "Instrumental": 0.3941614627838135,
+        "Vocals": 0.004240125417709351
+      }
+    },
+    "dry_wet": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "noreverb": 0.3088986575603485,
+        "reverb": 0.3893324136734009
+      }
+    },
+    "lead_back": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "Vocals": 9.224567293131258e-06,
+        "Instrumental": 0.39391809701919556
+      }
+    },
+    "drums": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 6,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "kick": 0.35162806510925293,
+        "snare": 0.20583957433700562,
+        "toms": 0.15245236456394196,
+        "hh": 0.013868024572730064,
+        "ride": 0.01996944099664688,
+        "crash": 0.004666141699999571
+      }
+    },
+    "six_stem_alt": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "drums": 0.32133719325065613,
+        "bass": 0.26264578104019165,
+        "other": 0.1391274333000183,
+        "vocals": 0.008380291052162647,
+        "guitar": 0.0014657970750704408,
+        "piano": 0.004394247196614742
+      }
+    },
+    "strings": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "strings": 0.0007457792526111007,
+        "other": 0.39438173174858093
+      }
+    },
+    "synth": {
+      "backend": "mlx_full",
+      "dtype": "float32",
+      "forward_calls": 2,
+      "silence_ok": true,
+      "input_frames": 96037,
+      "model_frames": 88234,
+      "peaks": {
+        "synth": 0.11722242087125778,
+        "other": 0.3460610806941986
+      }
+    },
+    "demix": {
+      "files_verified": 2
+    },
+    "structure": {
+      "backend": "mlx",
+      "bpm": 120,
+      "beats": 31,
+      "downbeats": 8,
+      "segments": 2
+    }
+  },
+  "runtime_sha256": "dc9e8bbaae473274e2f53935c74beac39bdbd03ee817a9e37d8d078c760394ae"
+}

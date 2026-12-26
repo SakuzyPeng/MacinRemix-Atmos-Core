@@ -1,0 +1,36 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+exclude = ["tools/validation/scene-writer"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98"
+license = "MIT"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+clap = "4.6"
+ctrlc = {version = "3.5", features=["termination"]}
+tempfile = "3"
+renamore = "0.3"
+sha2 = "0.10"
+rustfft = "=6.4.1"
+ebur128 = { version = "=0.1.10", default-features = false }
+macin-atmos = {version = "=0.2.0", features = ["read"]}
+macin-bwf = "=0.2.0"
+zip = { version="4.6", default-features=false, features=["deflate"] }
+mr_io = {package = "macinremix-io", path = "crates/io"}
+mr_spec = {package = "macinremix-spec", path = "crates/spec"}
+mr_analysis = {package = "macinremix-analysis", path = "crates/analysis"}
+mr_dsp = {package = "macinremix-dsp", path = "crates/dsp"}
+mr_engine = {package = "macinremix-engine", path = "crates/engine"}
+mr_render = {package = "macinremix-render", path = "crates/render"}
+mr_qc = {package = "macinremix-qc", path = "crates/qc"}
